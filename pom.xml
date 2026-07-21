@@ -18,14 +18,14 @@
     <inceptionYear>2022</inceptionYear>
 
     <scm>
-        <connection>scm:git@github.com:Computer-Kurzweil/wator.git</connection>
-        <developerConnection>scm:git:git@github.com:Computer-Kurzweil/wator.git</developerConnection>
-        <url>https://github.com/Computer-Kurzweil/wator/tree/${project.scm.tag}</url>
+        <connection>scm:git@github.com:thomaswoehlkebochum/wator.git</connection>
+        <developerConnection>scm:git:git@github.com:thomaswoehlkebochum/wator.git</developerConnection>
+        <url>https://github.com/thomaswoehlkebochum/wator/tree/${project.scm.tag}</url>
         <tag>HEAD</tag>
     </scm>
 
     <issueManagement>
-        <url>https://github.com/Computer-Kurzweil/wator/issues/</url>
+        <url>https://github.com/thomaswoehlkebochum/wator/issues/</url>
         <system>GitHub</system>
     </issueManagement>
 
