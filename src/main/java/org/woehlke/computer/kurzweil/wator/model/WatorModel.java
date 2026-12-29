@@ -42,7 +42,7 @@ import java.util.Random;
 @EqualsAndHashCode(exclude = {"random"})
 public class WatorModel implements Serializable {
 
-    static final long serialVersionUID = 242L;
+    private static final long serialVersionUID = 242L;
 
     /**
      * List of the Simulated Bacteria Cells.
@@ -81,9 +81,9 @@ public class WatorModel implements Serializable {
 
     public WatorModel(ComputerKurzweilProperties computerKurzweilProperties) {
         this.computerKurzweilProperties = computerKurzweilProperties;
-        int scale = this.computerKurzweilProperties.getSimulatedevolution().getView().getScale();
-        int width = scale * this.computerKurzweilProperties.getSimulatedevolution().getView().getWidth();
-        int height = scale * this.computerKurzweilProperties.getSimulatedevolution().getView().getHeight();
+        int scale = this.computerKurzweilProperties.getWator().getView().getScale();
+        int width = scale * this.computerKurzweilProperties.getWator().getView().getWidth();
+        int height = scale * this.computerKurzweilProperties.getWator().getView().getHeight();
         this.worldDimensions = new WorldPoint(width,height);
         long seed = new Date().getTime();
         this.random = new Random(seed);

@@ -6,6 +6,7 @@ import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
 import org.woehlke.computer.kurzweil.wator.model.WatorModel;
 import org.woehlke.computer.kurzweil.wator.view.canvas.population.PopulationStatisticsElementsPanelLifeCycle;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -24,7 +25,8 @@ import java.io.Serializable;
 @Log4j2
 public class WatorController extends Thread implements Runnable, Serializable {
 
-    static final long serialVersionUID = 242L;
+    @Serial
+    private static final long serialVersionUID = -8445462631632160053L;
 
     /**
      * Data Model for the Simulation

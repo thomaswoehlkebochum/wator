@@ -23,7 +23,7 @@ import java.io.Serializable;
 //TODO rename to AbstractPanel, see also to TabPanel
 public abstract class SubTabImpl extends JPanel implements Serializable {
 
-    static final long serialVersionUID = 242L;
+    private static final long serialVersionUID = 242L;
 
     private final String title;
     private final String subTitle;

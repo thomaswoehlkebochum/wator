@@ -27,7 +27,7 @@ import java.awt.*;
 @Getter
 public class WatorCanvas extends JComponent {
 
-    static final long serialVersionUID = 242L;
+    private static final long serialVersionUID = 242L;
 
     /**
      * Reference to the Data Model.
