@@ -7,7 +7,7 @@ import lombok.ToString;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
 import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WatorWorldLattice;
-import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WorldPoint;
 
 import java.util.ArrayList;
 import java.util.Date;

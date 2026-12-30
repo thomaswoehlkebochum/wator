@@ -1,6 +1,6 @@
 package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
 
-import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WorldPoint;
 
 /**
  * Orientation defines the new position after next move.

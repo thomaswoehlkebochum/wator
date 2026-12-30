@@ -2,7 +2,7 @@ package org.woehlke.computer.kurzweil.wator.control;
 
 import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.view.WatorFrame;
-import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
+import org.woehlke.computer.kurzweil.wator.view.WatorCanvas;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
 
 /**

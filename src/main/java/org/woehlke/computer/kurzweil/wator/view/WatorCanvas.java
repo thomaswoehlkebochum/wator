@@ -1,8 +1,8 @@
-package org.woehlke.computer.kurzweil.wator.view.canvas;
+package org.woehlke.computer.kurzweil.wator.view;
 
 import lombok.Getter;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
-import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WorldPoint;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
 
 import javax.swing.*;

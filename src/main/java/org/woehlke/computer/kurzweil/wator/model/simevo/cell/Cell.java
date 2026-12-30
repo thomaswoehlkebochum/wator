@@ -2,7 +2,7 @@ package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WorldPoint;
 
 import java.util.Random;
 

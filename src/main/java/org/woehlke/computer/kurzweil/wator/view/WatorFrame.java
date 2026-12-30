@@ -4,7 +4,6 @@ import lombok.Getter;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.control.WatorController;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
-import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
 
 import javax.accessibility.Accessible;
 import javax.swing.*;
