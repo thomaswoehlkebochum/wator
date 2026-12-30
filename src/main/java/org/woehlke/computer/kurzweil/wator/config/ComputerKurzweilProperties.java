@@ -9,7 +9,6 @@ import lombok.*;
 import lombok.extern.log4j.Log4j2;
 
 import java.io.InputStream;
-import java.io.Serializable;
 import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 
@@ -774,22 +773,22 @@ public class ComputerKurzweilProperties {
     public static class Wator {
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.View view = new SimulatedEvolution.View();
+        public View view = new View();
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.Control control = new SimulatedEvolution.Control();
+        public Control control = new Control();
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.CellConf cellConf = new SimulatedEvolution.CellConf();
+        public CellConf cellConf = new CellConf();
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.Population population = new SimulatedEvolution.Population();
+        public Population population = new Population();
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.Food food = new SimulatedEvolution.Food();
+        public Food food = new Food();
 
         @Valid
-        public ComputerKurzweilProperties.SimulatedEvolution.GardenOfEden gardenOfEden = new SimulatedEvolution.GardenOfEden();
+        public GardenOfEden gardenOfEden = new GardenOfEden();
 
         @ToString
         @Getter

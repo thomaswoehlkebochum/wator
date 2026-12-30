@@ -5,7 +5,6 @@ import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 
 import java.awt.*;
-import java.io.Serializable;
 
 import static java.awt.Color.*;
 
@@ -24,7 +23,6 @@ import static java.awt.Color.*;
  * Date: 25.08.13
  * Time: 12:40
  */
-@Log4j2
 @Getter
 @ToString
 public enum LifeCycleStatus {
@@ -46,10 +44,4 @@ public enum LifeCycleStatus {
     }
 
     public Color getColor() { return colorBackground; }
-    public Color getColorForeground() {
-        return colorFont;
-    }
-    public Color getColorBackground() {
-        return colorBackground;
-    }
 }

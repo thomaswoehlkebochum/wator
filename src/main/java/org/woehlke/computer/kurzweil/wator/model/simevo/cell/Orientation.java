@@ -3,8 +3,6 @@ package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
 import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
-import java.io.Serializable;
-
 /**
  * Orientation defines the new position after next move.
  * &copy; 2006 - 2027 Thomas Woehlke.
@@ -16,7 +14,6 @@ import java.io.Serializable;
  * Date: 04.02.2006
  * Time: 19:50:51
  */
-@Log4j2
 public enum Orientation {
 
     FORWARD(0, 2),

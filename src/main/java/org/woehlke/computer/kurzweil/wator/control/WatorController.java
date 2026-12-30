@@ -5,9 +5,6 @@ import org.woehlke.computer.kurzweil.wator.view.WatorFrame;
 import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
 
-import java.io.Serial;
-import java.io.Serializable;
-
 /**
  * The ControllerThread controls the Interactions between Model and View (MVC-Pattern).
  * &copy; 2006 - 2027 Thomas Woehlke.
@@ -19,7 +16,6 @@ import java.io.Serializable;
  * Date: 05.02.2006
  * Time: 00:36:20
  */
-@Log4j2
 public class WatorController extends Thread implements Runnable {
 
     /**

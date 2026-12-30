@@ -57,7 +57,7 @@ public class WatorFrame extends JFrame implements MenuContainer,
 
     private final static int HEIGHT_OF_STATISTICS = 0;
 
-    private final ComputerKurzweilProperties computerKurzweilProperties;
+    private transient final ComputerKurzweilProperties computerKurzweilProperties;
 
     /**
      * Subtitle Label for DesktopApp and Title Label for Applet.
@@ -72,7 +72,7 @@ public class WatorFrame extends JFrame implements MenuContainer,
     /**
      * ControllerThread for Interachtions between Model and View (MVC-Pattern).
      */
-    private final WatorController watorController;
+    private transient final WatorController watorController;
 
     /**
      * The View for the World. Food and Cells are painted to the Canvas.
@@ -82,7 +82,7 @@ public class WatorFrame extends JFrame implements MenuContainer,
     /**
      * Data Model for the Simulation. The World contains the Bacteria Cells and the Food.
      */
-    private final WatorModel watorModel;
+    private transient final WatorModel watorModel;
 
     private volatile Rectangle rectangleBounds;
     private volatile Dimension dimensionSize;

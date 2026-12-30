@@ -1,8 +1,9 @@
 package org.woehlke.computer.kurzweil.wator.model.simevo.world;
 
 import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
 import lombok.ToString;
-import lombok.extern.log4j.Log4j2;
 
 /**
  * A Point is used to define the Position of Cell or as a Vector for defining Dimensions.
@@ -15,9 +16,10 @@ import lombok.extern.log4j.Log4j2;
  * Date: 04.02.2006
  * Time: 23:47:05
  */
-@Log4j2
 @ToString
 @EqualsAndHashCode
+@Setter
+@Getter
 public class WorldPoint {
 
     /**
@@ -37,22 +39,6 @@ public class WorldPoint {
 
     public WorldPoint(int x, int y) {
         this.x = x;
-        this.y = y;
-    }
-
-    public int getX() {
-        return x;
-    }
-
-    public void setX(int x) {
-        this.x = x;
-    }
-
-    public int getY() {
-        return y;
-    }
-
-    public void setY(int y) {
         this.y = y;
     }
 

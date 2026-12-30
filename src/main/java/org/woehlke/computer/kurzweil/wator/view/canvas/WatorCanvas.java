@@ -32,7 +32,7 @@ public class WatorCanvas extends JComponent {
     /**
      * Reference to the Data Model.
      */
-    private final WatorModel tabModel;
+    private transient final WatorModel tabModel;
 
     private final Color WATER = Color.BLACK;
     private final Color FOOD = Color.GREEN;
