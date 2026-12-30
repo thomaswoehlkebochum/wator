@@ -10,7 +10,7 @@
     </skin>
     <bannerLeft>
         <name>WaTor</name>
-        <src>img/thomas_woehlke__geburt_einer_vision__logo.png</src>
+        <src>/img/thomas_woehlke__geburt_einer_vision__logo.png</src>
         <href>https://java.woehlke.org/</href>
     </bannerLeft>
     <publishDate position="navigation-bottom"/>
@@ -20,7 +20,7 @@
     </poweredBy>
     <body>
         <links>
-            <item name="GitHub project" href="https://github.com/Computer-Kurzweil/wator/" />
+            <item name="GitHub project" href="https://github.com/thomaswoehlkebochum/wator/" />
         </links>
         <breadcrumbs>
             <item name="Thomas Woehlke on GitHub" href="https://github.com/thomaswoehlkebochum" />
