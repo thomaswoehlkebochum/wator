@@ -4,6 +4,7 @@ import lombok.EqualsAndHashCode;
 import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 
+import java.io.Serial;
 import java.io.Serializable;
 import java.util.List;
 import java.util.Random;
@@ -25,12 +26,13 @@ import java.util.ArrayList;
 @EqualsAndHashCode(exclude = {"random"})
 public class CellCore implements Serializable {
 
-    static final long serialVersionUID = 242L;
+    @Serial
+    private static final long serialVersionUID = 242L;
 
     /**
      * The DNA Values of the Genome.
      */
-    private List<Integer> dna = new ArrayList<Integer>();
+    private List<Integer> dna = new ArrayList<>();
 
     private final static int MIN_VALUE = 0;
     private final static int MAX_VALUE = 16;
@@ -52,7 +54,7 @@ public class CellCore implements Serializable {
 
     private CellCore(Random random, List<Integer> rna) {
         this.random = random;
-        dna = new ArrayList<Integer>();
+        //dna = new ArrayList<Integer>();
         dna.addAll(rna);
     }
 
@@ -65,16 +67,14 @@ public class CellCore implements Serializable {
      * @return the other Child CellCore.
      */
     public CellCore performMitosis() {
-        List<Integer> rna = new ArrayList<Integer>();
-        for (Integer dnaBase:dna) {
-            rna.add(dnaBase);
-        }
+        List<Integer> rna = new ArrayList<>();
+        rna.addAll(dna);
         CellCore child = new CellCore(random, rna);
         int baseIndex = random.nextInt() % Orientation.values().length;
         if (baseIndex < MIN_VALUE) {
             baseIndex *= -1;
         }
-        Orientation base[] = Orientation.values();
+        Orientation[] base = Orientation.values();
         this.decrease(base[baseIndex]);
         child.increase(base[baseIndex]);
         return child;
