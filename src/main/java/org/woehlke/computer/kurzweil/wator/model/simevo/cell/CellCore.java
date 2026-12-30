@@ -2,7 +2,6 @@ package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-import lombok.extern.log4j.Log4j2;
 
 import java.util.List;
 import java.util.Random;

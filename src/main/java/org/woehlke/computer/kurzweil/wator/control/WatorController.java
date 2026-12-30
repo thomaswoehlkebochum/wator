@@ -1,5 +1,6 @@
 package org.woehlke.computer.kurzweil.wator.control;
 
+import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.view.WatorFrame;
 import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
@@ -15,6 +16,7 @@ import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
  * Date: 05.02.2006
  * Time: 00:36:20
  */
+@Log4j2
 public class WatorController extends Thread implements Runnable {
 
     /**
@@ -61,7 +63,8 @@ public class WatorController extends Thread implements Runnable {
             try {
                 sleep(timeToWait);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                log.warn(e.getMessage());
+                //e.printStackTrace();
             }
         } while (doMyJob);
     }
