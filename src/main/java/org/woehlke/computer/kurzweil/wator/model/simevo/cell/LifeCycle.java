@@ -4,8 +4,6 @@ import lombok.EqualsAndHashCode;
 import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 
-import java.io.Serializable;
-
 import static org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycleStatus.YOUNG_AND_FAT;
 
 /**
@@ -25,9 +23,7 @@ import static org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycleSta
 @Log4j2
 @ToString
 @EqualsAndHashCode
-public class LifeCycle implements Serializable {
-
-    static final long serialVersionUID = 242L;
+public class LifeCycle {
 
     /**
      * Status of the LifeCycle is fat, age and hunger.

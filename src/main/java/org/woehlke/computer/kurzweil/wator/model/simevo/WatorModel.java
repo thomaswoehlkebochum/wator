@@ -10,7 +10,6 @@ import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
 import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WatorWorldLattice;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
-import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -36,14 +35,12 @@ import java.util.Random;
 @Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
-public class WatorModel implements Serializable {
-
-    private static final long serialVersionUID = 242L;
+public class WatorModel {
 
     /**
      * List of the Simulated Bacteria Cells.
      */
-    private List<Cell> cells;
+    private List<Cell> cells = new ArrayList<>();
 
     /**
      * Start with 20 Cells.
@@ -67,7 +64,7 @@ public class WatorModel implements Serializable {
     private final WatorWorldLattice watorWorldLattice;
 
     @Getter
-    private final ComputerKurzweilProperties computerKurzweilProperties;
+    private transient final ComputerKurzweilProperties computerKurzweilProperties;
 
     public WatorModel(ComputerKurzweilProperties computerKurzweilProperties) {
         this.computerKurzweilProperties = computerKurzweilProperties;
@@ -87,7 +84,7 @@ public class WatorModel implements Serializable {
      * Create the initial Population of Bacteria Cells and give them their position in the World.
      */
     private void createPopulation() {
-        cells = new ArrayList<Cell>();
+        //cells = new ArrayList<Cell>();
         for (int i = 0; i < INITIAL_POPULATION; i++) {
             int x = random.nextInt(worldDimensions.getX());
             int y = random.nextInt(worldDimensions.getY());

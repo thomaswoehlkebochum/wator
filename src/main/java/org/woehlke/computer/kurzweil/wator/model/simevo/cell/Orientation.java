@@ -17,7 +17,7 @@ import java.io.Serializable;
  * Time: 19:50:51
  */
 @Log4j2
-public enum Orientation implements Serializable {
+public enum Orientation {
 
     FORWARD(0, 2),
     HARD_RIGHT(2, 1),

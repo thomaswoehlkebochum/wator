@@ -20,10 +20,7 @@ import java.io.Serializable;
  * Time: 00:36:20
  */
 @Log4j2
-public class WatorController extends Thread implements Runnable, Serializable {
-
-    @Serial
-    private static final long serialVersionUID = -8445462631632160053L;
+public class WatorController extends Thread implements Runnable {
 
     /**
      * Data Model for the Simulation

@@ -5,7 +5,6 @@ import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
-import java.io.Serializable;
 import java.util.Random;
 
 /**
@@ -29,9 +28,7 @@ import java.util.Random;
 @Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
-public class Cell implements Serializable {
-
-    static final long serialVersionUID = 242L;
+public class Cell {
 
     /**
      * Contains the DNA for Random based Moving

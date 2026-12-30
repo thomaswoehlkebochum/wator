@@ -27,7 +27,7 @@ import static java.awt.Color.*;
 @Log4j2
 @Getter
 @ToString
-public enum LifeCycleStatus implements Serializable {
+public enum LifeCycleStatus {
 
     YOUNG(BLUE, WHITE),
     YOUNG_AND_FAT(YELLOW, BLACK),

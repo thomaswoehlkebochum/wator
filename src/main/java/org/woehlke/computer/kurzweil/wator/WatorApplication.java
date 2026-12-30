@@ -26,7 +26,6 @@ public class WatorApplication {
         String jarFilePath = "target/wator.jar";
         ComputerKurzweilProperties properties = ComputerKurzweilProperties.propertiesFactory(configFileName, jarFilePath);
         this.watorFrame = new WatorFrame(properties);
-
     }
 
     public void start(){

@@ -4,8 +4,6 @@ import lombok.EqualsAndHashCode;
 import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 
-import java.io.Serializable;
-
 /**
  * A Point is used to define the Position of Cell or as a Vector for defining Dimensions.
  * &copy; 2006 - 2027 Thomas Woehlke.
@@ -20,9 +18,7 @@ import java.io.Serializable;
 @Log4j2
 @ToString
 @EqualsAndHashCode
-public class WorldPoint implements Serializable {
-
-    static final long serialVersionUID = 242L;
+public class WorldPoint {
 
     /**
      * Horizontal X-Coordinate. Also used as Width;
@@ -86,7 +82,7 @@ public class WorldPoint implements Serializable {
      * @return The Set of Points belonging to the Neighbourhood of the position given by this Point Object.
      */
     public WorldPoint[] getNeighbourhood(WorldPoint max){
-        WorldPoint neighbourhood[] = new WorldPoint[9];
+        WorldPoint[] neighbourhood = new WorldPoint[9];
         int maxX = max.getX();
         int maxY = max.getY();
         neighbourhood[0]= new WorldPoint((this.x+maxX-1) % maxX,(this.y+maxY-1) % maxY);

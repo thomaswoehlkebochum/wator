@@ -6,7 +6,6 @@ import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycle;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
-import java.io.Serializable;
 import java.util.Random;
 
 /**
@@ -23,9 +22,7 @@ import java.util.Random;
 @Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
-public class WatorWorldLattice implements Serializable {
-
-    private static final long serialVersionUID = 242L;
+public class WatorWorldLattice {
 
     /**
      * Grid of World where every Place can have food.

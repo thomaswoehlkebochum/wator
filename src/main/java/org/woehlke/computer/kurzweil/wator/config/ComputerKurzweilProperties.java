@@ -9,6 +9,7 @@ import lombok.*;
 import lombok.extern.log4j.Log4j2;
 
 import java.io.InputStream;
+import java.io.Serializable;
 import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 

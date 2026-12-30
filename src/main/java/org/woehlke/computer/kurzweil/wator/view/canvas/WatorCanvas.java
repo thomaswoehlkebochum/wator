@@ -8,6 +8,7 @@ import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
 
 import javax.swing.*;
 import java.awt.*;
+import java.io.Serial;
 
 
 /**
@@ -25,7 +26,8 @@ import java.awt.*;
 @Getter
 public class WatorCanvas extends JComponent {
 
-    private static final long serialVersionUID = 242L;
+    @Serial
+    private static final long serialVersionUID = -3091687989143699774L;
 
     /**
      * Reference to the Data Model.

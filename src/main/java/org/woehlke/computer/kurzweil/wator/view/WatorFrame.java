@@ -15,6 +15,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.WindowEvent;
 import java.awt.event.WindowListener;
 import java.awt.image.ImageObserver;
+import java.io.Serial;
 import java.io.Serializable;
 
 import static javax.swing.SwingConstants.CENTER;
@@ -45,9 +46,10 @@ import static javax.swing.SwingConstants.CENTER;
 @Log4j2
 @Getter
 public class WatorFrame extends JFrame implements MenuContainer,
-    WindowListener, ActionListener, Serializable, ImageObserver, Accessible {
+    WindowListener, ActionListener, ImageObserver, Accessible {
 
-    static final long serialVersionUID = 242L;
+    @Serial
+    private final static long serialVersionUID = 8006650992007354638L;
 
     private final static int EXIT_STATUS = 0;
 
