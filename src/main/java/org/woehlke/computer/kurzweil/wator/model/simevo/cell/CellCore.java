@@ -30,7 +30,7 @@ public class CellCore implements Serializable {
     /**
      * The DNA Values of the Genome.
      */
-    private List<Integer> dna;
+    private List<Integer> dna = new ArrayList<Integer>();
 
     private final static int MIN_VALUE = 0;
     private final static int MAX_VALUE = 16;
@@ -42,7 +42,7 @@ public class CellCore implements Serializable {
     private Random random;
 
     public CellCore(Random random) {
-        dna = new ArrayList<Integer>();
+        //dna = new ArrayList<Integer>();
         this.random = random;
         for (int i = 0; i < Orientation.values().length; i++) {
             int gen = random.nextInt() % MAX_INITIAL_VALUE;
