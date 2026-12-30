@@ -4,10 +4,8 @@ import lombok.Getter;
 import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.control.WatorController;
-import org.woehlke.computer.kurzweil.wator.model.WatorModel;
-import org.woehlke.computer.kurzweil.wator.config.WatorParameter;
+import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
 import org.woehlke.computer.kurzweil.wator.view.canvas.WatorCanvas;
-import org.woehlke.computer.kurzweil.wator.view.canvas.population.PopulationStatisticsElementsPanelLifeCycle;
 
 import javax.accessibility.Accessible;
 import javax.swing.*;
@@ -23,27 +21,24 @@ import static javax.swing.SwingConstants.CENTER;
 
 /**
  * This Frame is the Container for running the Simulation.
- * It containes a World Data Model, a Controller Thread and a WorldCanvas View.
- *
- * &copy; 2006 - 2008 Thomas Woehlke.
- * @author Thomas Woehlke
+ * It contains a World Data Model, a Controller Thread and a WorldCanvas View.
  *
  * @see WatorModel
  * @see WatorController
  * @see WatorCanvas
- * @see PopulationStatisticsElementsPanelLifeCycle
  *
  * @see ComputerKurzweilProperties
- * @see WatorParameter
  *
  * @see javax.swing.JFrame
  * @see java.awt.image.ImageObserver
  * @see java.awt.event.WindowListener
  *
- * @see <a href="https://thomas-woehlke.blogspot.com/2016/01/mandelbrot-set-drawn-by-turing-machine.html">Blog Article</a>
- * @see <a href="https://github.com/Computer-Kurzweil/simulated-evolution">Github Repository</a>
- * @see <a href="https://java.woehlke.org/simulated-evolution/">Maven Project Repository</a>
+ * &copy; 2006 - 2027 Thomas Woehlke.
+ * @author Thomas Woehlke
  *
+ * @see <a href="https://en.wikipedia.org/wiki/Wa-Tor">Wikipedia Article</a>
+ * @see <a href="https://github.com/thomaswoehlkebochum/wator">GitHub Repository</a>
+ * @see <a href="https://java.woehlke.org/kurzweil/wator/">Maven Project Repository</a>
  * Date: 04.02.2006
  * Time: 18:47:46
  */
@@ -54,17 +49,11 @@ public class WatorFrame extends JFrame implements MenuContainer,
 
     static final long serialVersionUID = 242L;
 
-    private final static String TITLE = "Simulated Evolution";
-
     private final static int EXIT_STATUS = 0;
-
-    private final static String APPLET_POSITION = "Center";
 
     private final static int HEIGHT_OF_TITLE = 30;
 
-    private final static int HEIGHT_OF_STATISTICS = 60;
-
-    private final WatorParameter watorParameter;
+    private final static int HEIGHT_OF_STATISTICS = 0;
 
     private final ComputerKurzweilProperties computerKurzweilProperties;
 
@@ -93,12 +82,6 @@ public class WatorFrame extends JFrame implements MenuContainer,
      */
     private final WatorModel watorModel;
 
-    /**
-     * Display how many Cells per LifeCycleStatus and how many Cells in the whole Population for this Generation.
-     */
-    private final PopulationStatisticsElementsPanelLifeCycle panelLifeCycle;
-
-
     private volatile Rectangle rectangleBounds;
     private volatile Dimension dimensionSize;
 
@@ -109,25 +92,16 @@ public class WatorFrame extends JFrame implements MenuContainer,
             computerKurzweilProperties
         );
         this.canvas = new WatorCanvas(this.watorModel);
-        this.panelLifeCycle = new PopulationStatisticsElementsPanelLifeCycle(
-            this,
-            this.watorModel.getWatorPopulationCensusContainer()
-        );
         this.watorController = new WatorController(
-            this.watorModel, this.canvas, this.panelLifeCycle, this
+            this.watorModel, this.canvas,this
         );
         String subTitle =  computerKurzweilProperties.getWator().getView().getSubtitle();
         String copyright =  computerKurzweilProperties.getWator().getView().getCopyright();
         this.subTitleLabel = new JLabel(subTitle, CENTER);
         this.copyrightLabel = new JLabel(copyright, CENTER);
-        this.watorParameter = new WatorParameter();
-        //this.simulatedEvolutionApplet = new SimulatedEvolutionApplet(this);
-        //this.simulatedEvolutionApplet.init();
-        //this.add(APPLET_POSITION, simulatedEvolutionApplet);
         this.setLayout(new BorderLayout());
         this.add(this.subTitleLabel, BorderLayout.NORTH);
         this.add(this.canvas, BorderLayout.CENTER);
-        this.add(this.panelLifeCycle, BorderLayout.SOUTH);
         addWindowListener(this);
         showMeInit();
     }

@@ -1,4 +1,4 @@
-package org.woehlke.computer.kurzweil.wator.model;
+package org.woehlke.computer.kurzweil.wator.model.simevo;
 
 
 import lombok.EqualsAndHashCode;
@@ -6,12 +6,9 @@ import lombok.Getter;
 import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
-import org.woehlke.computer.kurzweil.wator.model.cell.Cell;
-import org.woehlke.computer.kurzweil.wator.model.census.WatorPopulationCensus;
-import org.woehlke.computer.kurzweil.wator.model.census.WatorPopulationCensusContainer;
-import org.woehlke.computer.kurzweil.wator.config.WatorParameter;
-import org.woehlke.computer.kurzweil.wator.model.lattice.WatorWorldLattice;
-import org.woehlke.computer.kurzweil.wator.model.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
+import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WatorWorldLattice;
+import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -23,16 +20,15 @@ import java.util.Random;
  * The World contains Water, Cells and Food.
  * It is the Data Model of the Simulation in a MVC Pattern.
  *
- * &copy; 2006 - 2008 Thomas Woehlke.
- * @author Thomas Woehlke
- *
  * @see Cell
  * @see WatorWorldLattice
  *
- * @see <a href="https://thomas-woehlke.blogspot.com/2016/01/mandelbrot-set-drawn-by-turing-machine.html">Blog Article</a>
- * @see <a href="https://github.com/Computer-Kurzweil/simulated-evolution">Github Repository</a>
- * @see <a href="https://java.woehlke.org/simulated-evolution/">Maven Project Repository</a>
+ * &copy; 2006 - 2027 Thomas Woehlke.
+ * @author Thomas Woehlke
  *
+ * @see <a href="https://en.wikipedia.org/wiki/Wa-Tor">Wikipedia Article</a>
+ * @see <a href="https://github.com/thomaswoehlkebochum/wator">GitHub Repository</a>
+ * @see <a href="https://java.woehlke.org/kurzweil/wator/">Maven Project Repository</a>
  * User: thomas
  * Date: 04.02.2006
  * Time: 19:06:20
@@ -71,12 +67,6 @@ public class WatorModel implements Serializable {
     private final WatorWorldLattice watorWorldLattice;
 
     @Getter
-    private final WatorPopulationCensusContainer watorPopulationCensusContainer;
-
-    @Getter
-    private final WatorParameter watorParameter;
-
-    @Getter
     private final ComputerKurzweilProperties computerKurzweilProperties;
 
     public WatorModel(ComputerKurzweilProperties computerKurzweilProperties) {
@@ -90,10 +80,6 @@ public class WatorModel implements Serializable {
         this.watorWorldLattice = new WatorWorldLattice(
             this.worldDimensions, this.random
         );
-        this.watorPopulationCensusContainer = new WatorPopulationCensusContainer(
-            computerKurzweilProperties
-        );
-        this.watorParameter = new WatorParameter();
         this.createPopulation();
     }
 
@@ -101,7 +87,6 @@ public class WatorModel implements Serializable {
      * Create the initial Population of Bacteria Cells and give them their position in the World.
      */
     private void createPopulation() {
-        WatorPopulationCensus populationCensus = new WatorPopulationCensus();
         cells = new ArrayList<Cell>();
         for (int i = 0; i < INITIAL_POPULATION; i++) {
             int x = random.nextInt(worldDimensions.getX());
@@ -115,9 +100,7 @@ public class WatorModel implements Serializable {
             WorldPoint pos = new WorldPoint(x, y);
             Cell cell = new Cell(worldDimensions, pos, random);
             cells.add(cell);
-            populationCensus.countStatusOfOneCell(cell.getLifeCycleStatus());
         }
-        this.watorPopulationCensusContainer.push(populationCensus);
     }
 
     /**
@@ -125,7 +108,6 @@ public class WatorModel implements Serializable {
      * Every Cell moves, eats, dies of hunger, and it has sex: splitting into two children with changed DNA.
      */
     public boolean letLivePopulation() {
-        WatorPopulationCensus populationCensus = new WatorPopulationCensus();
         watorWorldLattice.letFoodGrow();
         WorldPoint pos;
         List<Cell> children = new ArrayList<Cell>();
@@ -148,10 +130,6 @@ public class WatorModel implements Serializable {
             cells.remove(dead);
         }
         cells.addAll(children);
-        for (Cell cell:cells) {
-            populationCensus.countStatusOfOneCell(cell.getLifeCycleStatus());
-        }
-        this.watorPopulationCensusContainer.push(populationCensus);
         return ! cells.isEmpty();
     }
 

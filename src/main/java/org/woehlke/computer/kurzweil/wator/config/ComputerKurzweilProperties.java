@@ -13,12 +13,12 @@ import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 
 /**
- * &copy; 2006 - 2008 Thomas Woehlke.
+ * &copy; 2006 - 2027 Thomas Woehlke.
  * @author Thomas Woehlke
  *
- * @see <a href="https://thomas-woehlke.blogspot.com/2016/01/mandelbrot-set-drawn-by-turing-machine.html">Blog Article</a>
- * @see <a href="https://github.com/Computer-Kurzweil/simulated-evolution">Github Repository</a>
- * @see <a href="https://java.woehlke.org/simulated-evolution/">Maven Project Repository</a>
+ * @see <a href="https://en.wikipedia.org/wiki/Wa-Tor">Wikipedia Article</a>
+ * @see <a href="https://github.com/thomaswoehlkebochum/wator">GitHub Repository</a>
+ * @see <a href="https://java.woehlke.org/kurzweil/wator/">Maven Project Repository</a>
  */
 @Log4j2
 @ToString

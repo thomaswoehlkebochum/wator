@@ -1,24 +1,22 @@
-package org.woehlke.computer.kurzweil.wator.model.lattice;
+package org.woehlke.computer.kurzweil.wator.model.simevo.lattice;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
 import lombok.extern.log4j.Log4j2;
-import org.woehlke.computer.kurzweil.wator.model.cell.LifeCycle;
-import org.woehlke.computer.kurzweil.wator.model.world.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycle;
+import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
 import java.io.Serializable;
 import java.util.Random;
 
 /**
  * Map of World where every Place can have food needed by the Bacteria Cells for eating.
- *
- * &copy; 2006 - 2013 Thomas Woehlke.
+ * &copy; 2006 - 2027 Thomas Woehlke.
  * @author Thomas Woehlke
  *
- * @see <a href="https://thomas-woehlke.blogspot.com/2016/01/mandelbrot-set-drawn-by-turing-machine.html">Blog Article</a>
- * @see <a href="https://github.com/Computer-Kurzweil/simulated-evolution">Github Repository</a>
- * @see <a href="https://java.woehlke.org/simulated-evolution/">Maven Project Repository</a>
- *
+ * @see <a href="https://en.wikipedia.org/wiki/Wa-Tor">Wikipedia Article</a>
+ * @see <a href="https://github.com/thomaswoehlkebochum/wator">GitHub Repository</a>
+ * @see <a href="https://java.woehlke.org/kurzweil/wator/">Maven Project Repository</a>
  * Date: 24.08.13
  * Time: 12:37
  */
@@ -32,7 +30,7 @@ public class WatorWorldLattice implements Serializable {
     /**
      * Grid of World where every Place can have food.
      */
-    private int worldMapFood[][];
+    private int[][] worldMapFood;
 
     /**
      * How much food per Time Step (a day) shall be placed in this World.
