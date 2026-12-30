@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>wator</artifactId>
-    <version>1.0.9-SNAPSHOT</version>
+    <version>1.0.9</version>
     <packaging>jar</packaging>
 
     <name>Water Torus</name>
@@ -21,7 +21,7 @@
         <connection>scm:git@github.com:thomaswoehlkebochum/wator.git</connection>
         <developerConnection>scm:git:git@github.com:thomaswoehlkebochum/wator.git</developerConnection>
         <url>https://github.com/thomaswoehlkebochum/wator/tree/${project.scm.tag}</url>
-        <tag>HEAD</tag>
+        <tag>wator-1.0.9</tag>
     </scm>
 
     <issueManagement>
