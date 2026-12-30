@@ -1,7 +1,6 @@
 package org.woehlke.computer.kurzweil.wator.view.canvas;
 
 import lombok.Getter;
-import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
@@ -22,7 +21,6 @@ import java.io.Serial;
  * Date: 05.02.2006
  * Time: 00:51:51
  */
-@Log4j2
 @Getter
 public class WatorCanvas extends JComponent {
 

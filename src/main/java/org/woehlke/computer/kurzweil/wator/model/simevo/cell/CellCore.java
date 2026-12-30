@@ -19,7 +19,6 @@ import java.util.ArrayList;
  * Date: 04.02.2006
  * Time: 19:55:23
  */
-@Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
 public class CellCore {

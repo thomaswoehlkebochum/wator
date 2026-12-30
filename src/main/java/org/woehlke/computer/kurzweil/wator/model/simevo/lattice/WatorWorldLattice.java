@@ -2,7 +2,6 @@ package org.woehlke.computer.kurzweil.wator.model.simevo.lattice;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycle;
 import org.woehlke.computer.kurzweil.wator.model.simevo.world.WorldPoint;
 
@@ -19,7 +18,6 @@ import java.util.Random;
  * Date: 24.08.13
  * Time: 12:37
  */
-@Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
 public class WatorWorldLattice {
@@ -105,7 +103,7 @@ public class WatorWorldLattice {
      * @return the engergy of the food, will be added to cell's fat.
      */
     public int eat(WorldPoint position) {
-        WorldPoint neighbourhood[] = position.getNeighbourhood(this.dimensions);
+        WorldPoint[] neighbourhood = position.getNeighbourhood(this.dimensions);
         int food=0;
         for (WorldPoint neighbourhoodPosition:neighbourhood){
             food += worldMapFood[neighbourhoodPosition.getX()][neighbourhoodPosition.getY()];

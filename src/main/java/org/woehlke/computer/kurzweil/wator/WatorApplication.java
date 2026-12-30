@@ -1,6 +1,5 @@
 package org.woehlke.computer.kurzweil.wator;
 
-import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.view.WatorFrame;
 
@@ -16,7 +15,6 @@ import org.woehlke.computer.kurzweil.wator.view.WatorFrame;
  * @see <a href="https://github.com/thomaswoehlkebochum/wator">GitHub Repository</a>
  * @see <a href="https://java.woehlke.org/kurzweil/wator/">Maven Project Repository</a>
  */
-@Log4j2
 public class WatorApplication {
 
     private final WatorFrame watorFrame;

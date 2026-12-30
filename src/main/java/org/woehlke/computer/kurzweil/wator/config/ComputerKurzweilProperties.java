@@ -1020,7 +1020,8 @@ public class ComputerKurzweilProperties {
             properties = mapper.readValue(input, ComputerKurzweilProperties.class);
             log.info(properties.toString());
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error(e.getMessage());
+            //e.printStackTrace();
             properties = new ComputerKurzweilProperties();
         }
         log.info("propertiesFactory done");

@@ -2,7 +2,6 @@ package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-import lombok.extern.log4j.Log4j2;
 
 import static org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycleStatus.YOUNG_AND_FAT;
 
@@ -20,7 +19,6 @@ import static org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycleSta
  * Date: 04.02.2006
  * Time: 23:12:31
  */
-@Log4j2
 @ToString
 @EqualsAndHashCode
 public class LifeCycle {

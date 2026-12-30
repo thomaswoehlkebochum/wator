@@ -1,7 +1,6 @@
 package org.woehlke.computer.kurzweil.wator.view;
 
 import lombok.Getter;
-import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.control.WatorController;
 import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
@@ -16,7 +15,6 @@ import java.awt.event.WindowEvent;
 import java.awt.event.WindowListener;
 import java.awt.image.ImageObserver;
 import java.io.Serial;
-import java.io.Serializable;
 
 import static javax.swing.SwingConstants.CENTER;
 
@@ -43,7 +41,6 @@ import static javax.swing.SwingConstants.CENTER;
  * Date: 04.02.2006
  * Time: 18:47:46
  */
-@Log4j2
 @Getter
 public class WatorFrame extends JFrame implements MenuContainer,
     WindowListener, ActionListener, ImageObserver, Accessible {

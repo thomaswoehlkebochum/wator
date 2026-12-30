@@ -4,7 +4,6 @@ package org.woehlke.computer.kurzweil.wator.model.simevo;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.ToString;
-import lombok.extern.log4j.Log4j2;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
 import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WatorWorldLattice;
@@ -32,7 +31,6 @@ import java.util.Random;
  * Date: 04.02.2006
  * Time: 19:06:20
  */
-@Log4j2
 @ToString(exclude = {"random"})
 @EqualsAndHashCode(exclude = {"random"})
 public class WatorModel {
