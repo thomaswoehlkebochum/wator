@@ -1,13 +1,13 @@
-package org.woehlke.computer.kurzweil.wator.model.simevo;
+package org.woehlke.computer.kurzweil.wator.model;
 
 
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.ToString;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
-import org.woehlke.computer.kurzweil.wator.model.simevo.cell.Cell;
-import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WatorWorldLattice;
-import org.woehlke.computer.kurzweil.wator.model.simevo.lattice.WorldPoint;
+import org.woehlke.computer.kurzweil.wator.model.cell.Cell;
+import org.woehlke.computer.kurzweil.wator.model.lattice.WatorWorldLattice;
+import org.woehlke.computer.kurzweil.wator.model.lattice.WorldPoint;
 
 import java.util.ArrayList;
 import java.util.Date;

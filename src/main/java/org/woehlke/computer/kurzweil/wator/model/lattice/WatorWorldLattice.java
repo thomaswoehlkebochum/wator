@@ -1,8 +1,8 @@
-package org.woehlke.computer.kurzweil.wator.model.simevo.lattice;
+package org.woehlke.computer.kurzweil.wator.model.lattice;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-import org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycle;
+import org.woehlke.computer.kurzweil.wator.model.cell.LifeCycle;
 
 import java.util.Random;
 

@@ -3,7 +3,7 @@ package org.woehlke.computer.kurzweil.wator.view;
 import lombok.Getter;
 import org.woehlke.computer.kurzweil.wator.config.ComputerKurzweilProperties;
 import org.woehlke.computer.kurzweil.wator.control.WatorController;
-import org.woehlke.computer.kurzweil.wator.model.simevo.WatorModel;
+import org.woehlke.computer.kurzweil.wator.model.WatorModel;
 
 import javax.accessibility.Accessible;
 import javax.swing.*;

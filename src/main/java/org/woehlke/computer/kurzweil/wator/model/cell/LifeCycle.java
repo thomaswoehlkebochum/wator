@@ -1,9 +1,9 @@
-package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
+package org.woehlke.computer.kurzweil.wator.model.cell;
 
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
 
-import static org.woehlke.computer.kurzweil.wator.model.simevo.cell.LifeCycleStatus.YOUNG_AND_FAT;
+import static org.woehlke.computer.kurzweil.wator.model.cell.LifeCycleStatus.YOUNG_AND_FAT;
 
 /**
  * State of the Cell which monitors age and getting enough food.

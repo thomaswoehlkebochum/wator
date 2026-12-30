@@ -1,4 +1,4 @@
-package org.woehlke.computer.kurzweil.wator.model.simevo.lattice;
+package org.woehlke.computer.kurzweil.wator.model.lattice;
 
 import lombok.EqualsAndHashCode;
 import lombok.Getter;

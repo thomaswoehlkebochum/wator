@@ -1,4 +1,4 @@
-package org.woehlke.computer.kurzweil.wator.model.simevo.cell;
+package org.woehlke.computer.kurzweil.wator.model.cell;
 
 import lombok.Getter;
 import lombok.ToString;
